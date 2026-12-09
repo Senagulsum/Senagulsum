@@ -16,7 +16,7 @@ Each repository covers one data type or one analysis, and runs end to end on syn
 | Repository | Scope | Report |
 |---|---|---|
 | [condor-actlumus-qc-pipeline](https://github.com/Senagulsum/condor-actlumus-qc-pipeline) | Import and quality control of Condor ActLumus light-logger exports: study-window trimming, duplicates, clock gaps, non-wear detection, daily light summaries | [HTML](https://senagulsum.github.io/condor-actlumus-qc-pipeline/) |
-| [mam-sensor-dreem-html](https://github.com/Senagulsum/mam-sensor-dreem-html) | MaM Sense EMG recorded through an Arduino: sampling-rate and signal checks, IIR filtering, task-block RMS | [HTML](https://senagulsum.github.io/mam-sensor-dreem-html/) |
+| [mam-sensor-dreem-html](https://github.com/Senagulsum/mam-sensor-dreem-html) | MaM Lab, a browser app for EMG / EOG / ECG from a MaM Sense board via Arduino (Web Serial): live filtering, signal-quality checks, guided tests and recording; Dreem headband tab and clock sync | [Open app](https://senagulsum.github.io/mam-sensor-dreem-html/) |
 | [dreem-sleep-html-report](https://github.com/Senagulsum/dreem-sleep-html-report) | Dreem-style headband exports: hypnograms, standard sleep metrics, stage transitions, agreement with the device summary | [HTML](https://senagulsum.github.io/dreem-sleep-html-report/) |
 | [evolutionary-genomics-r](https://github.com/Senagulsum/evolutionary-genomics-r) | McDonald–Kreitman tests and dN/dS for tissue-specific versus genome-wide genes | [HTML](https://senagulsum.github.io/evolutionary-genomics-r/) |
 
