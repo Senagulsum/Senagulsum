@@ -1,28 +1,34 @@
-### Hi, I'm Sena Gülsüm Akgün 👋
+## Sena Gülsüm Akgün
 
-Chronobiology and sleep researcher based in İzmir, Türkiye. I work on **how real-world light exposure shapes sleep**, using wearable light loggers, sleep trackers and reproducible statistics in R.
+Chronobiology and sleep researcher, İzmir, Türkiye. I study how the light people actually receive in daily life relates to their sleep, using wrist-worn light loggers, consumer sleep trackers and statistical analysis in R.
 
-- 🎓 MSc Biotechnology (2026) and BSc Molecular Biology & Genetics (2025), İzmir Institute of Technology (IZTECH)
-- 🔬 Research focus: personal melanopic light exposure, sleep architecture, wearable/actigraphy data harmonisation, biostatistics
-- 🧬 Background in evolutionary genomics (McDonald–Kreitman tests, dN/dS) in R
+MSc Biotechnology (2026) and BSc Molecular Biology and Genetics (2025), İzmir Institute of Technology.
 
 ### Publications
 
 - **Akgün, S.G.** et al. (2026). Light exposure and sleep architecture in real-world settings. *npj Biological Timing and Sleep*, 3, 30. [doi:10.1038/s44323-026-00087-z](https://doi.org/10.1038/s44323-026-00087-z)
-- Zauner, J., Didikoglu, A., … **Akgün, S.G.**, et al. (2026). Environmental and behavioural determinants of the personal light exposome. *bioRxiv* preprint. [doi:10.64898/2026.06.04.730226](https://doi.org/10.64898/2026.06.04.730226)
+- Zauner, J., Didikoglu, A., … **Akgün, S.G.**, et al. (2026). Environmental and behavioural determinants of the personal light exposome. *bioRxiv*. [doi:10.64898/2026.06.04.730226](https://doi.org/10.64898/2026.06.04.730226)
 
-### Showcase repositories
+### Code
 
-All use **simulated data** and include a rendered HTML report.
+Each repository covers one data type or one analysis, and runs end to end on synthetic inputs with `Rscript run_all.R`.
 
-| Repository | What it shows |
-|---|---|
-| [wearable-light-sleep-analytics](https://github.com/Senagulsum/wearable-light-sleep-analytics) | Melanopic EDI feature extraction (`LightLogR`), alignment to nightly sleep, linear mixed-effects models with Benjamini–Hochberg correction |
-| [condor-actlumus-qc-pipeline](https://github.com/Senagulsum/condor-actlumus-qc-pipeline) | Condor ActLumus light-logger import and QC: non-wear detection, clock gaps, duplicates, daily light summaries |
-| [mam-sensor-dreem-html](https://github.com/Senagulsum/mam-sensor-dreem-html) | MaM Sense EMG: sampling and signal checks, IIR filtering, task-block RMS, with a tab linking to the Dreem report |
-| [dreem-sleep-html-report](https://github.com/Senagulsum/dreem-sleep-html-report) | Dreem-style headband hypnograms → sleep metrics, stage transitions, device-agreement checks |
-| [evolutionary-genomics-r](https://github.com/Senagulsum/evolutionary-genomics-r) | McDonald–Kreitman tests, dN/dS and bootstrap α for tissue-specific vs genome-wide genes |
+| Repository | Scope | Report |
+|---|---|---|
+| [condor-actlumus-qc-pipeline](https://github.com/Senagulsum/condor-actlumus-qc-pipeline) | Import and quality control of Condor ActLumus light-logger exports: study-window trimming, duplicates, clock gaps, non-wear detection, daily light summaries | [HTML](https://senagulsum.github.io/condor-actlumus-qc-pipeline/) |
+| [mam-sensor-dreem-html](https://github.com/Senagulsum/mam-sensor-dreem-html) | MaM Sense EMG recorded through an Arduino: sampling-rate and signal checks, IIR filtering, task-block RMS | [HTML](https://senagulsum.github.io/mam-sensor-dreem-html/) |
+| [dreem-sleep-html-report](https://github.com/Senagulsum/dreem-sleep-html-report) | Dreem-style headband exports: hypnograms, standard sleep metrics, stage transitions, agreement with the device summary | [HTML](https://senagulsum.github.io/dreem-sleep-html-report/) |
+| [evolutionary-genomics-r](https://github.com/Senagulsum/evolutionary-genomics-r) | McDonald–Kreitman tests and dN/dS for tissue-specific versus genome-wide genes | [HTML](https://senagulsum.github.io/evolutionary-genomics-r/) |
 
-### Toolkit
+Code linked to my thesis and manuscripts in preparation is private until publication.
 
-**R** · RStudio · R Markdown / HTML reports · tidyverse (`dplyr`, `tidyr`, `purrr`, `ggplot2`) · `lubridate` · `LightLogR` · `lme4` / `lmerTest` · multiple-testing correction · wearable light and actigraphy data cleaning
+### Conventions in these repositories
+
+- `R/` holds the core functions only. Synthetic inputs are generated separately in `data-raw/` and written to `data/`, so the same analysis runs on real files placed in `data/`.
+- `analysis/report.Rmd` is the analysis; `docs/index.html` is its rendered output.
+- READMEs state the input format, the processing and exclusion rules, and how to reproduce the report.
+- No participant data are stored in any public repository.
+
+### Tools
+
+R and R Markdown · tidyverse · lubridate · LightLogR · lme4 / lmerTest · melanopic EDI and actigraphy data processing · multiple-testing correction
